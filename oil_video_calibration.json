@@ -1,0 +1,35 @@
+{
+  "cm_per_pixel": 0.03115645604191552,
+  "known_length_cm": 20.0,
+  "ruler_pixels": 641.9215321888191,
+  "video_path": "C:\\Users\\raque\\OneDrive\\Documentos\\GitHub\\transport-phenomena\\oil_video.mp4",
+  "bubble_measurements": [
+    {
+      "frame": 120,
+      "diameter_px": 11.317610009230663,
+      "radius_cm": 0.17630830937606912
+    },
+    {
+      "frame": 173,
+      "diameter_px": 11.497424426592142,
+      "radius_cm": 0.1791094993711819
+    },
+    {
+      "frame": 174,
+      "diameter_px": 13.204357813875626,
+      "radius_cm": 0.20570049689486983
+    },
+    {
+      "frame": 175,
+      "diameter_px": 20.56721806722141,
+      "radius_cm": 0.32040081280793725
+    },
+    {
+      "frame": 176,
+      "diameter_px": 15.343934205517888,
+      "radius_cm": 0.239031305792131
+    }
+  ],
+  "mean_radius_cm": 0.2241100848484378,
+  "sigma_radius_cm": 0.059463271196696615
+}

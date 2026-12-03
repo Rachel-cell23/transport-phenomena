@@ -1,0 +1,10 @@
+Video: C:\Users\raque\OneDrive\Documentos\GitHub\transport-phenomena\water_video.mp4
+Calibration scale s: 0.03992537 cm/pixel
+Mean radius R: 0.23866089 ± 0.02998175 cm (0.0023866089 ± 0.0002998175 m)
+Liquid density rho_l: 0.99444444 g/cm^3 (994.444444 kg/m^3)
+Terminal velocity window: 0.016000 to 0.779000 s
+Terminal velocity v_t: 23.64432668 ± 7.10538625 cm/s (0.2364432668 ± 0.0710538625 m/s)
+Theoretical terminal velocity v_t,theo: 1233.31823008 cm/s (12.3331823008 m/s)
+Relative velocity error: 98.082869%
+Dynamic viscosity mu: 0.05216127517 ± 0.02043187805 Pa·s
+Reynolds number Re: 1122.325238

@@ -1,0 +1,10 @@
+Video: C:\Users\raque\OneDrive\Documentos\GitHub\transport-phenomena\stokes_reference.mp4
+Calibration scale s: 0.01999522 cm/pixel
+Mean radius R: 0.13973699 ± 0.02064604 cm (0.0013973699 ± 0.0002064604 m)
+Liquid density rho_l: 0.99444444 g/cm^3 (994.444444 kg/m^3)
+Terminal velocity window: 0.050000 to 5.150000 s
+Terminal velocity v_t: 1.76275043 ± 0.85598963 cm/s (0.0176275043 ± 0.0085598963 m/s)
+Theoretical terminal velocity v_t,theo: 422.80039104 cm/s (4.2280039104 m/s)
+Relative velocity error: 99.583077%
+Dynamic viscosity mu: 0.239852666 ± 0.1363421919 Pa·s
+Reynolds number Re: 48.99059599

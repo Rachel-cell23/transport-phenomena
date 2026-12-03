@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f3e8">
+    <meta name="description" content="A gentle little flower-picking game and botanical journal.">
+    <title>Petal Picker — a little flower field</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Petal Picker home">
+          <span class="wordmark-flower" aria-hidden="true">✿</span>
+          <span>petal <b>picker</b></span>
+        </a>
+        <p class="top-note"><span class="sun-dot" aria-hidden="true"></span> A little time in the garden</p>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">YOUR POCKET BOTANICAL GARDEN</p>
+            <h1 id="page-title">A slower kind of <em>gathering.</em></h1>
+            <p class="intro-copy">Choose a bloom, pick its petals one by one, and keep a little journal of what you find.</p>
+          </div>
+          <div class="day-mark" aria-label="No timer, no hurry">
+            <span class="day-mark-icon" aria-hidden="true">☼</span>
+            <span>No timer<br><b>no hurry</b></span>
+          </div>
+        </section>
+
+        <div class="game-layout">
+          <section class="garden-card" aria-labelledby="flower-heading">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">THE FLOWER PATCH</p>
+                <h2 id="flower-heading">Pick a flower</h2>
+              </div>
+              <span class="tiny-label"><span aria-hidden="true">✳</span> 6 blooms to meet</span>
+            </div>
+            <nav id="flower-picker" class="flower-picker" aria-label="Choose a flower"></nav>
+
+            <div class="flower-info">
+              <div>
+                <div class="name-line">
+                  <h3 id="flower-name"></h3>
+                  <span id="flower-kind" class="kind-tag"></span>
+                </div>
+                <p id="flower-latin" class="latin-name"></p>
+              </div>
+              <span id="flower-count" class="count-pill"></span>
+            </div>
+
+            <div class="flower-stage">
+              <div class="stage-caption"><span>YOUR BLOOM</span><span>✳</span></div>
+              <div id="flower-art" class="flower-art" aria-label="Flower illustration"></div>
+              <p class="stage-hint"><span class="hint-sparkle" aria-hidden="true">✧</span> Tap or click a petal to gather it</p>
+            </div>
+
+            <div class="fact-card">
+              <span class="fact-icon" aria-hidden="true">✳</span>
+              <div>
+                <p class="eyebrow">A LITTLE FLOWER NOTE</p>
+                <p id="flower-fact" class="fact-copy"></p>
+              </div>
+            </div>
+            <p id="game-status" class="sr-only" role="status" aria-live="polite"></p>
+          </section>
+
+          <aside class="journal-card" aria-labelledby="journal-title">
+            <div class="journal-heading">
+              <div>
+                <p class="eyebrow">KEPT CLOSE</p>
+                <h2 id="journal-title">Petal journal</h2>
+              </div>
+              <span class="journal-stamp" aria-hidden="true">✿</span>
+            </div>
+            <div class="journal-summary">
+              <div class="total-number" id="total-count">0</div>
+              <div><span>petals gathered</span><small id="flower-progress">A fresh page awaits</small></div>
+            </div>
+            <div class="journal-rule"><span></span><span class="rule-flower" aria-hidden="true">✿</span><span></span></div>
+            <div id="journal-list" class="journal-list" aria-label="Collected petals by flower"></div>
+            <button id="reset-journal" class="reset-button" type="button">Start a fresh journal <span aria-hidden="true">↺</span></button>
+            <p class="save-note"><span aria-hidden="true">⌂</span> Your finds stay on this device.</p>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>Made for the curious, unhurried gardener.</span>
+        <span class="footer-flower" aria-hidden="true">✿ &nbsp; ✾ &nbsp; ✿</span>
+      </footer>
+    </div>
+  </body>
+</html>

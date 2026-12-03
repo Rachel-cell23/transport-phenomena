@@ -1,0 +1,10 @@
+Video: C:\Users\raque\OneDrive\Documentos\GitHub\transport-phenomena\oil_video.mp4
+Calibration scale s: 0.03115646 cm/pixel
+Mean radius R: 0.22411008 ± 0.05946327 cm (0.0022411008 ± 0.0005946327 m)
+Liquid density rho_l: 0.95000000 g/cm^3 (950.000000 kg/m^3)
+Terminal velocity window: 0.016700 to 0.716700 s
+Terminal velocity v_t: 16.74972040 ± 3.39643013 cm/s (0.1674972040 ± 0.0339643013 m/s)
+Theoretical terminal velocity v_t,theo: 12.36729396 cm/s (0.1236729396 m/s)
+Relative velocity error: 35.435613%
+Dynamic viscosity mu: 0.06202209155 ± 0.03523374632 Pa·s
+Reynolds number Re: 8.49069571

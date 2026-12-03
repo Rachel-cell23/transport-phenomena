@@ -1,0 +1,34 @@
+{
+  "cm_per_pixel": 0.019843954553694337,
+  "known_length_cm": 10.0,
+  "ruler_pixels": 503.9318132351954,
+  "bubble_measurements": [
+    {
+      "frame": 0,
+      "diameter_px": 13.49218655732831,
+      "radius_cm": 0.13386916843679433
+    },
+    {
+      "frame": 1,
+      "diameter_px": 13.291704508869241,
+      "radius_cm": 0.13187999010756768
+    },
+    {
+      "frame": 2,
+      "diameter_px": 14.675973767211346,
+      "radius_cm": 0.1456146782338761
+    },
+    {
+      "frame": 3,
+      "diameter_px": 13.320351799160514,
+      "radius_cm": 0.13216422787088092
+    },
+    {
+      "frame": 4,
+      "diameter_px": 12.750774908755865,
+      "radius_cm": 0.12651289890686873
+    }
+  ],
+  "mean_radius_cm": 0.13400819271119752,
+  "sigma_radius_cm": 0.007050509127088824
+}

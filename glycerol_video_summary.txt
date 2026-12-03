@@ -1,0 +1,10 @@
+Video: C:\Users\raque\OneDrive\Documentos\GitHub\transport-phenomena\glycerol_video.mp4
+Calibration scale s: 0.03140370 cm/pixel
+Mean radius R: 0.37480081 ± 0.08740860 cm (0.0037480081 ± 0.0008740860 m)
+Liquid density rho_l: 1.32250000 g/cm^3 (1322.500000 kg/m^3)
+Terminal velocity window: 0.016700 to 3.550000 s
+Terminal velocity v_t: 3.99386754 ± 2.80593131 cm/s (0.0399386754 ± 0.0280593131 m/s)
+Theoretical terminal velocity v_t,theo: 2.79055749 cm/s (0.0279055749 m/s)
+Relative velocity error: 43.120776%
+Dynamic viscosity mu: 1.013130335 ± 0.8543665908 Pa·s
+Reynolds number Re: 0.2730560826

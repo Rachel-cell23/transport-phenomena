@@ -1,0 +1,35 @@
+{
+  "cm_per_pixel": 0.03140370193351864,
+  "known_length_cm": 20.0,
+  "ruler_pixels": 636.8675910355992,
+  "video_path": "C:\\Users\\raque\\OneDrive\\Documentos\\GitHub\\transport-phenomena\\glycerol_video.mp4",
+  "bubble_measurements": [
+    {
+      "frame": 83,
+      "diameter_px": 20.879114470678275,
+      "radius_cm": 0.32784074373649813
+    },
+    {
+      "frame": 93,
+      "diameter_px": 24.405339085391955,
+      "radius_cm": 0.38320899711205064
+    },
+    {
+      "frame": 94,
+      "diameter_px": 16.380056042557793,
+      "radius_cm": 0.2571971988074079
+    },
+    {
+      "frame": 95,
+      "diameter_px": 26.70045384591485,
+      "radius_cm": 0.41924654703339065
+    },
+    {
+      "frame": 96,
+      "diameter_px": 30.984281885997444,
+      "radius_cm": 0.4865105764859922
+    }
+  ],
+  "mean_radius_cm": 0.3748008126350679,
+  "sigma_radius_cm": 0.08740859549883855
+}

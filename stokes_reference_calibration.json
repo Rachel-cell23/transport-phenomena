@@ -1,0 +1,35 @@
+{
+  "cm_per_pixel": 0.019995219306086384,
+  "known_length_cm": 10.0,
+  "ruler_pixels": 500.1195459234639,
+  "video_path": "C:\\Users\\raque\\OneDrive\\Documentos\\GitHub\\transport-phenomena\\stokes_reference.mp4",
+  "bubble_measurements": [
+    {
+      "frame": 0,
+      "diameter_px": 13.73997223393485,
+      "radius_cm": 0.13736687903853248
+    },
+    {
+      "frame": 1,
+      "diameter_px": 13.206036167420862,
+      "radius_cm": 0.13202879466584433
+    },
+    {
+      "frame": 2,
+      "diameter_px": 14.375612619732523,
+      "radius_cm": 0.1437217634954474
+    },
+    {
+      "frame": 3,
+      "diameter_px": 17.115801288578734,
+      "radius_cm": 0.17111710018226384
+    },
+    {
+      "frame": 4,
+      "diameter_px": 11.447775577950527,
+      "radius_cm": 0.11445039162399029
+    }
+  ],
+  "mean_radius_cm": 0.13973698580121569,
+  "sigma_radius_cm": 0.02064603771653132
+}

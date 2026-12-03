@@ -1,0 +1,35 @@
+{
+  "cm_per_pixel": 0.039925370109476076,
+  "known_length_cm": 20.0,
+  "ruler_pixels": 500.9346173913891,
+  "video_path": "C:\\Users\\raque\\OneDrive\\Documentos\\GitHub\\transport-phenomena\\water_video.mp4",
+  "bubble_measurements": [
+    {
+      "frame": 88,
+      "diameter_px": 12.940366890422213,
+      "radius_cm": 0.25832446872625847
+    },
+    {
+      "frame": 89,
+      "diameter_px": 12.500160115001295,
+      "radius_cm": 0.24953675950956886
+    },
+    {
+      "frame": 90,
+      "diameter_px": 9.35198259276556,
+      "radius_cm": 0.18669068313677134
+    },
+    {
+      "frame": 91,
+      "diameter_px": 12.043874399154042,
+      "radius_cm": 0.24042807146913445
+    },
+    {
+      "frame": 92,
+      "diameter_px": 12.94036689042218,
+      "radius_cm": 0.2583244687262578
+    }
+  ],
+  "mean_radius_cm": 0.2386608903135982,
+  "sigma_radius_cm": 0.029981754976936822
+}

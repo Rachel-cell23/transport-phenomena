@@ -1,0 +1,165 @@
+:root {
+  color-scheme: light;
+  --ink: #29392f;
+  --muted: #798277;
+  --paper: #f6f3e8;
+  --card: #fffdf7;
+  --line: #eae6d9;
+  --green: #627b54;
+  --deep-green: #40563e;
+  --soft-green: #e8eddf;
+  --coral: #d9876e;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(ellipse at 82% 8%, rgba(225, 218, 188, .25), transparent 27rem),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, a { font: inherit; }
+button { color: inherit; }
+
+.page-shell { width: min(1160px, calc(100% - 64px)); margin: 0 auto; }
+.topbar { height: 82px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(104, 116, 93, .16); }
+.wordmark { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); text-decoration: none; font-size: 19px; letter-spacing: -.7px; }
+.wordmark b { font-weight: 700; }
+.wordmark-flower { color: #d78c6c; font-size: 27px; line-height: 1; }
+.top-note { display: flex; align-items: center; gap: 9px; color: #70796c; font-size: 12px; letter-spacing: .02em; }
+.sun-dot { width: 8px; height: 8px; border-radius: 50%; background: #d7a66b; box-shadow: 0 0 0 4px rgba(215, 166, 107, .14); }
+
+.intro { padding: 43px 1px 35px; display: flex; align-items: center; justify-content: space-between; }
+.eyebrow { margin: 0; color: #8a907e; font-size: 9px; font-weight: 700; letter-spacing: .17em; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { margin: 9px 0 8px; font-family: var(--serif); font-size: clamp(31px, 4vw, 43px); font-weight: 500; letter-spacing: -.045em; line-height: 1.12; }
+h1 em { color: #71835e; font-weight: 500; }
+.intro-copy { margin: 0; color: #737b70; font-size: 13px; line-height: 1.7; }
+.day-mark { display: flex; align-items: center; gap: 11px; padding: 11px 16px; border: 1px solid #e8e1ce; border-radius: 40px; color: #777766; font-family: var(--serif); font-size: 11px; line-height: 1.35; transform: rotate(2deg); }
+.day-mark b { color: #525f4b; font-weight: 600; }
+.day-mark-icon { color: #d3a468; font-size: 26px; line-height: 1; }
+
+.game-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(270px, .8fr); align-items: stretch; gap: 22px; }
+.garden-card, .journal-card { background: var(--card); border: 1px solid rgba(93, 107, 79, .11); border-radius: 15px; box-shadow: 0 8px 28px rgba(70, 66, 45, .045); }
+.garden-card { padding: 26px 29px 22px; }
+.section-heading, .journal-heading { display: flex; align-items: center; justify-content: space-between; }
+.section-heading h2, .journal-heading h2 { margin: 5px 0 0; font-family: var(--serif); font-size: 23px; font-weight: 500; letter-spacing: -.025em; }
+.tiny-label { display: inline-flex; align-items: center; gap: 7px; color: #969687; font-size: 10px; }
+.tiny-label span { color: #b1a578; font-size: 15px; }
+.flower-picker { display: flex; gap: 8px; overflow-x: auto; padding: 17px 0 14px; scrollbar-width: thin; scrollbar-color: #d9ddcf transparent; }
+.flower-choice { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 12px; border: 1px solid #e8e8dd; border-radius: 22px; background: transparent; color: #70796d; cursor: pointer; font-size: 10px; transition: background .18s, border-color .18s, color .18s; }
+.flower-choice:hover { border-color: #b8c3a8; color: var(--deep-green); }
+.flower-choice[aria-pressed="true"] { border-color: #738564; background: #eef1e7; color: #45573f; }
+.flower-choice:focus-visible, button:focus-visible, .petal:focus-visible { outline: 3px solid rgba(200, 137, 99, .7); outline-offset: 3px; }
+.choice-mark { font-size: 14px; line-height: 1; }
+
+.flower-info { display: flex; align-items: center; justify-content: space-between; padding: 6px 0 14px; }
+.name-line { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.name-line h3 { margin: 0; font-family: var(--serif); font-size: 20px; font-weight: 500; }
+.kind-tag { padding: 4px 7px; border-radius: 3px; background: #f3eee0; color: #918366; font-size: 8px; letter-spacing: .1em; text-transform: uppercase; }
+.latin-name { margin: 3px 0 0; color: #a0a093; font-family: var(--serif); font-size: 11px; font-style: italic; }
+.count-pill { padding: 6px 10px; border: 1px solid #e9e7dc; border-radius: 18px; color: #77816f; font-size: 9px; white-space: nowrap; }
+
+.flower-stage { position: relative; display: flex; min-height: 345px; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; border: 1px solid rgba(144, 151, 122, .13); border-radius: 11px; background:
+  radial-gradient(ellipse at 50% 46%, rgba(255, 255, 251, .97) 0, rgba(249, 248, 238, .9) 45%, rgba(237, 238, 220, .5) 100%),
+  #f2f1e4; }
+.stage-caption { position: absolute; top: 15px; left: 17px; right: 17px; display: flex; justify-content: space-between; color: #9a9c88; font-size: 8px; font-weight: 700; letter-spacing: .17em; }
+.stage-caption span:last-child { color: #c4b68e; font-size: 14px; }
+.flower-art { width: min(100%, 345px); height: 295px; margin-top: 2px; }
+.flower-art svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.stem { fill: none; stroke: #687e59; stroke-linecap: round; stroke-width: 5; }
+.leaf { fill: #92a27c; stroke: #647956; stroke-width: 2; }
+.leaf-vein { fill: none; stroke: #d5dec4; stroke-width: 1.3; stroke-linecap: round; }
+.petal { cursor: pointer; transform-box: fill-box; transform-origin: center; transition: opacity .28s, filter .2s; }
+.petal:hover:not(.picked) { filter: brightness(1.06) saturate(1.1); }
+.petal:focus { outline: none; }
+.petal-shape { stroke: rgba(95, 72, 62, .33); stroke-width: 1.7; stroke-linejoin: round; }
+.petal-vein { fill: none; stroke: rgba(255, 250, 226, .68); stroke-width: 1.7; stroke-linecap: round; pointer-events: none; }
+.petal-detail { fill: none; stroke: rgba(108, 77, 66, .28); stroke-width: 1; stroke-linecap: round; pointer-events: none; }
+.petal.picked { opacity: .09; cursor: default; }
+.petal.picked .petal-shape { stroke-dasharray: 4 4; }
+.flower-center { stroke: rgba(111, 78, 36, .42); stroke-width: 2; }
+.seed { fill: rgba(120, 79, 39, .7); }
+.stage-hint { margin: -5px 0 12px; color: #929487; font-family: var(--serif); font-size: 11px; font-style: italic; }
+.hint-sparkle { color: #c49b6b; font-style: normal; font-size: 15px; }
+
+.fact-card { display: flex; gap: 12px; align-items: flex-start; margin-top: 14px; padding: 14px 16px; border: 1px solid #eee9da; border-radius: 8px; background: #fbf9f0; }
+.fact-icon { display: grid; flex: 0 0 25px; width: 25px; height: 25px; place-items: center; border-radius: 50%; background: #e9eddf; color: #7a8b66; font-size: 14px; }
+.fact-card .eyebrow { margin: 1px 0 5px; font-size: 8px; }
+.fact-copy { margin: 0; color: #6e766b; font-size: 11px; line-height: 1.65; }
+
+.journal-card { display: flex; flex-direction: column; padding: 25px 22px 18px; }
+.journal-heading h2 { font-size: 22px; }
+.journal-stamp { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid #eadfcb; border-radius: 50%; color: #c18a67; font-size: 18px; transform: rotate(-12deg); }
+.journal-summary { display: flex; align-items: center; gap: 13px; margin: 23px 0 12px; }
+.total-number { color: #667a54; font-family: var(--serif); font-size: 42px; letter-spacing: -.06em; line-height: 1; }
+.journal-summary div:last-child { display: flex; flex-direction: column; gap: 4px; color: #616d5c; font-size: 11px; }
+.journal-summary small { color: #a0a092; font-size: 9px; }
+.journal-rule { display: flex; align-items: center; gap: 7px; color: #b9a984; }
+.journal-rule span:not(.rule-flower) { height: 1px; flex: 1; background: #ede9dd; }
+.rule-flower { font-size: 11px; }
+.journal-list { display: flex; flex-direction: column; gap: 4px; padding: 12px 0 11px; }
+.journal-entry { display: grid; grid-template-columns: 27px minmax(0, 1fr) auto; align-items: center; gap: 9px; min-height: 47px; }
+.entry-flower { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; font-size: 15px; }
+.entry-copy { min-width: 0; }
+.entry-name { overflow: hidden; color: #566252; font-family: var(--serif); font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+.entry-marks { display: flex; gap: 2px; margin-top: 5px; }
+.entry-mark { width: 8px; height: 3px; border-radius: 3px; background: #e9e8de; }
+.entry-mark.found { background: var(--mark-color, #cf9877); }
+.entry-count { color: #9b9c8e; font-size: 9px; white-space: nowrap; }
+.empty-journal { padding: 26px 10px; color: #9a9c8e; font-family: var(--serif); font-size: 12px; font-style: italic; line-height: 1.6; text-align: center; }
+.reset-button { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-top: auto; padding: 10px 0; border: 0; border-top: 1px solid #eeeade; background: transparent; color: #858979; cursor: pointer; font-size: 10px; text-align: left; }
+.reset-button:hover { color: #a25e4b; }
+.reset-button span { font-size: 15px; }
+.save-note { margin: 3px 0 0; color: #a5a595; font-size: 9px; text-align: center; }
+.save-note span { color: #94a081; font-size: 12px; }
+
+.footer { display: flex; justify-content: space-between; padding: 22px 2px 28px; color: #9b9c8d; font-size: 9px; }
+.footer-flower { color: #c2aa84; font-size: 12px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+@media (max-width: 760px) {
+  .page-shell { width: min(100% - 34px, 600px); }
+  .topbar { height: 68px; }
+  .intro { padding: 32px 1px 25px; }
+  .intro-copy { max-width: 420px; }
+  .day-mark { padding: 8px 11px; }
+  .game-layout { grid-template-columns: 1fr; gap: 15px; }
+  .garden-card { padding: 22px 20px 19px; }
+  .journal-card { padding: 20px; }
+  .journal-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 14px; }
+  .journal-entry { grid-template-columns: 25px minmax(0, 1fr) auto; }
+  .reset-button { margin-top: 5px; }
+}
+
+@media (max-width: 480px) {
+  .page-shell { width: calc(100% - 24px); }
+  .top-note { font-size: 10px; }
+  .intro { align-items: flex-start; padding-top: 28px; }
+  h1 { max-width: 280px; font-size: 33px; }
+  .intro-copy { max-width: 290px; font-size: 12px; }
+  .day-mark { gap: 7px; margin-top: 12px; padding: 7px 9px; font-size: 9px; }
+  .day-mark-icon { font-size: 21px; }
+  .garden-card { padding: 19px 14px 15px; }
+  .section-heading h2 { font-size: 21px; }
+  .tiny-label { font-size: 9px; }
+  .flower-picker { margin-right: -14px; padding-right: 14px; }
+  .flower-stage { min-height: 305px; }
+  .flower-art { height: 260px; }
+  .stage-hint { font-size: 10px; }
+  .fact-card { padding: 12px; }
+  .journal-list { grid-template-columns: 1fr; }
+  .footer { gap: 10px; font-size: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
